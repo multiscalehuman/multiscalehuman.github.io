@@ -88,7 +88,7 @@ describe('MetadataPage', () => {
   it('sets the browser title to the dataset title', async () => {
     await setup();
 
-    expect(document.title).toBe('Lung, 1 mm, ~20–30 years | Multiscale Human Data Portal');
+    expect(document.title).toBe('Lung, 1 mm, ~20–30 years | Multiscale Human Data Showcase');
   });
 
   it('ends the breadcrumbs with the organ and scale', async () => {

@@ -7,7 +7,7 @@ describe('Hero', () => {
 
     expect(screen.getAllByRole('heading', { level: 1 })).toHaveLength(1);
     expect(
-      screen.getByRole('heading', { level: 1, name: 'CIFAR MacMillan Multiscale Human Data Portal' }),
+      screen.getByRole('heading', { level: 1, name: 'CIFAR MacMillan Multiscale Human Data Showcase' }),
     ).toBeInTheDocument();
   });
 
@@ -17,7 +17,7 @@ describe('Hero', () => {
     expect(screen.getByText('Explore data across space, time, and organs.')).toBeInTheDocument();
   });
 
-  it('renders the breadcrumbs to cifar.ca with Data Portal as plain text', async () => {
+  it('renders the breadcrumbs to cifar.ca with Data Showcase as plain text', async () => {
     await render(Hero);
     const nav = within(screen.getByRole('navigation', { name: 'Breadcrumb' }));
 
@@ -30,8 +30,8 @@ describe('Hero', () => {
       'href',
       'https://cifar.ca/research-programs/cifar-macmillan-multiscale-human/',
     );
-    expect(nav.getByText('Data Portal')).toBeInTheDocument();
-    expect(nav.queryByRole('link', { name: 'Data Portal' })).not.toBeInTheDocument();
+    expect(nav.getByText('Data Showcase')).toBeInTheDocument();
+    expect(nav.queryByRole('link', { name: 'Data Showcase' })).not.toBeInTheDocument();
   });
 
   it('renders the red CIFAR logo', async () => {

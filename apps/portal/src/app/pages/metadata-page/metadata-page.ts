@@ -21,7 +21,7 @@ const BASE_CRUMBS: BreadcrumbItem[] = [
     name: 'CIFAR MacMillan Multiscale Human',
     command: 'https://cifar.ca/research-programs/cifar-macmillan-multiscale-human/',
   },
-  { name: 'Data Portal', command: '/' },
+  { name: 'Data Showcase', command: '/' },
 ];
 
 /** AtlasNG icon for each organ, keyed by the organ name used in dataset metadata. */
@@ -112,6 +112,6 @@ export class MetadataPage {
       this.activeSection.setSections(sections);
     });
 
-    effect(() => this.browserTitle.setTitle(`${this.title()} | Multiscale Human Data Portal`));
+    effect(() => this.browserTitle.setTitle(`${this.title()} | Multiscale Human Data Showcase`));
   }
 }

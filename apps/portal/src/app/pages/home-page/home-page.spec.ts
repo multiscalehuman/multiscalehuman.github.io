@@ -10,7 +10,7 @@ describe('HomePage', () => {
     await render(HomePage);
 
     expect(
-      screen.getByRole('heading', { level: 1, name: 'CIFAR MacMillan Multiscale Human Data Portal' }),
+      screen.getByRole('heading', { level: 1, name: 'CIFAR MacMillan Multiscale Human Data Showcase' }),
     ).toBeInTheDocument();
   });
 
