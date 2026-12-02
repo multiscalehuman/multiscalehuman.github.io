@@ -14,7 +14,7 @@ describe('PrivacyPolicyPage', () => {
   it('links the breadcrumb trail back to the homepage', () => {
     const breadcrumbs = screen.getByRole('navigation', { name: 'Breadcrumb' });
 
-    expect(within(breadcrumbs).getByRole('link', { name: 'Multiscale Human Data Portal' })).toHaveAttribute(
+    expect(within(breadcrumbs).getByRole('link', { name: 'Multiscale Human Data Showcase' })).toHaveAttribute(
       'href',
       '/',
     );

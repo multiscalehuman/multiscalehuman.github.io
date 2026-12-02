@@ -10,7 +10,7 @@ export const appRoutes: Route[] = [
     path: '',
     pathMatch: 'full',
     component: HomePage,
-    title: 'CIFAR MacMillan Multiscale Human Data Portal',
+    title: 'CIFAR MacMillan Multiscale Human Data Showcase',
   },
   {
     path: 'dataset/:datasetId',
@@ -22,11 +22,11 @@ export const appRoutes: Route[] = [
   {
     path: 'privacy-policy',
     component: PrivacyPolicyPage,
-    title: 'Privacy Policy | Multiscale Human Data Portal',
+    title: 'Privacy Policy | Multiscale Human Data Showcase',
   },
   {
     path: '**',
     component: NotFoundPage,
-    title: 'Page Not Found | Multiscale Human Data Portal',
+    title: 'Page Not Found | Multiscale Human Data Showcase',
   },
 ];

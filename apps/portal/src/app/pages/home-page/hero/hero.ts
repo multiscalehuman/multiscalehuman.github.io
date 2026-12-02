@@ -10,7 +10,7 @@ const HERO_CRUMBS: BreadcrumbItem[] = [
     name: 'CIFAR MacMillan Multiscale Human',
     command: 'https://cifar.ca/research-programs/cifar-macmillan-multiscale-human/',
   },
-  { name: 'Data Portal' },
+  { name: 'Data Showcase' },
 ];
 
 /**

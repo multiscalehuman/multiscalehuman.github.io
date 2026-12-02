@@ -1,6 +1,6 @@
 # mhu-cube
 
-`<mhu-cube>`, the Space Time Organ Graph, is an accessible, responsive web component for comparing Multiscale Human Portal organ-imaging datasets and opening their metadata. It was prototyped in a separate repository and is now an Nx library in this workspace; the portal renders it on its home page.
+`<mhu-cube>`, the Space Time Organ Graph, is an accessible, responsive web component for comparing Multiscale Human Data Showcase organ-imaging datasets and opening their metadata. It was prototyped in a separate repository and is now an Nx library in this workspace; the portal renders it on its home page.
 
 When its container is wider than `64rem`, the component keeps its introduction visible beside a perspective canvas that plots each dataset by **space** (spatial scale), **time** (donor age, vertical), and **organ** (alphabetical), and reveals the selected dataset card beneath that introduction. At `64rem` and below, it replaces the canvas and selection workflow with direct [dataset cards](#dataset-cards), as many per row as fit at the designed card width (about `16rem`).
 

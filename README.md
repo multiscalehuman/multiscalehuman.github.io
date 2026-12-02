@@ -1,6 +1,6 @@
 # multiscalehuman.github.io
 
-Source for the CIFAR MacMillan Multiscale Human Data Portal, published at https://multiscalehuman.github.io/.
+Source for the CIFAR MacMillan Multiscale Human Data Showcase, published at https://multiscalehuman.github.io/.
 
 The workspace uses Nx 23 and Angular 22, with npm as the package manager. It builds on [AtlasNG](https://github.com/cns-iu/AtlasNG) for UI components, analytics, and shared tooling (`@atlasng/nx-plugin`, `@atlasng/eslint-plugin`, `@atlasng/prettier-config`, `@atlasng/tsconfig`, `@atlasng/commitlint-config`).
 
